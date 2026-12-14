@@ -1,16 +1,19 @@
-## Hi there 👋
+# Shortsy
 
-<!--
-**hustler-offer/hustler-offer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Shortsy — AI video clipper and Creative Studio for Shorts, Reels and TikTok.
 
-Here are some ideas to get you started:
+Shortsy turns podcasts, interviews and long YouTube videos into vertical Shorts. It picks clips with a real hook and payoff, cuts on full sentences, reframes speakers to 9:16 and adds word-timed captions. Free plan: 90 source minutes, 1080p, no watermark, no card.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Free creator tools
+
+- [SRT Subtitle Generator](https://shortsyflow.com/tools/srt-subtitle-generator)
+- [Shorts Safe Zone Checker](https://shortsyflow.com/tools/shorts-safe-zone-checker)
+- [Instagram Reel Transcript Generator](https://shortsyflow.com/tools/instagram-reel-transcript-generator)
+- [YouTube Transcript Generator](https://shortsyflow.com/tools/youtube-transcript-generator)
+- [Free AI Clip Maker](https://shortsyflow.com/tools/free-ai-clip-maker)
+
+## Links
+
+- Website: [https://shortsyflow.com/](https://shortsyflow.com/)
+- YouTube: [https://www.youtube.com/@ShortsyFlow](https://www.youtube.com/@ShortsyFlow)
+- Instagram: [https://www.instagram.com/shortsyflow/](https://www.instagram.com/shortsyflow/)
